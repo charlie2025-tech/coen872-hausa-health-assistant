@@ -1,0 +1,826 @@
+year,week,disease,suspected,confirmed,deaths,states,lgas,ytd_suspected,ytd_confirmed,ytd_deaths,ytd_cfr,source_url
+2025,1,Coronavirus Disease,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Diphtheria,187,114,6,5,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Lassa Fever,196,54,10,10,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Cerebrospinal Meningitis,12,0,0,4,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Yellow Fever,41,0,0,19,36,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Cholera,17,1,2,6,6,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Measles,73,1,0,22,47,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Mpox,54,2,0,5,6,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,Acute Flaccid Paralysis,79,0,0,24,69,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,1,National Influenza Sentinel Surveillance,4,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/1
+2025,2,Coronavirus Disease,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Diphtheria,187,114,6,5,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Lassa Fever,196,54,10,10,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Cerebrospinal Meningitis,12,0,0,4,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Yellow Fever,41,0,0,19,36,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Cholera,17,1,2,6,6,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Measles,73,1,0,22,47,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Mpox,54,2,0,5,6,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,Acute Flaccid Paralysis,79,0,0,24,69,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,2,National Influenza Sentinel Surveillance,4,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/2
+2025,3,Coronavirus Disease,43,0,0,6,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Diphtheria,153,104,0,5,31,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Lassa Fever,359,71,17,18,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Cerebrospinal Meningitis,12,0,1,4,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Yellow Fever,60,0,0,22,53,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Cholera,69,2,4,14,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Measles,92,27,0,17,69,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Mpox,42,6,0,16,42,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,Acute Flaccid Paralysis,76,0,0,23,67,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,3,National Influenza Sentinel Surveillance,68,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/3
+2025,4,Coronavirus Disease,45,0,0,5,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Diphtheria,185,137,5,4,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Lassa Fever,328,76,12,17,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Cerebrospinal Meningitis,24,5,2,7,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Yellow Fever,72,0,0,27,61,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Cholera,27,0,2,6,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Measles,43,12,0,9,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Mpox,44,6,0,16,29,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,Acute Flaccid Paralysis,25,0,0,15,23,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,4,National Influenza Sentinel Surveillance,51,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/1/4
+2025,5,Lassa Fever,379,68,17,11,23,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Yellow Fever,379,26,36,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Cerebrospinal Meningitis,26,3,2,7,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Cholera,140,2,0,10,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Measles,352,79,0,34,164,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Mpox,52,10,0,14,52,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Acute Flaccid Paralysis,107,0,0,29,97,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Coronavirus Disease,71,6,0,5,21,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,Diphtheria,148,107,1,3,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,5,National Influenza Sentinel Surveillance,71,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/5
+2025,6,Lassa Fever,363,54,10,13,23,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Cerebrospinal Meningitis,31,6,4,6,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Yellow Fever,42,0,0,20,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Cholera,72,0,3,9,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Measles,293,60,0,27,151,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Mpox,64,25,1,13,40,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Acute Flaccid Paralysis,138,0,0,29,104,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Coronavirus Disease,51,0,0,6,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,Diphtheria,127,98,0,4,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,6,National Influenza Sentinel Surveillance,51,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/6
+2025,7,Lassa Fever,267,38,9,12,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Cerebrospinal Meningitis,26,2,1,6,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Yellow Fever,23,0,0,15,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Cholera,53,3,5,10,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Measles,248,36,0,28,112,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Mpox,42,6,1,15,42,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Acute Flaccid Paralysis,132,0,0,28,100,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Coronavirus Disease,67,1,0,3,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,Diphtheria,128,112,6,4,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,7,National Influenza Sentinel Surveillance,64,5,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/7
+2025,8,Lassa Fever,314,54,6,11,26,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Cerebrospinal Meningitis,2,0,0,1,2,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Yellow Fever,3,0,0,3,3,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Cholera,18,0,4,4,6,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Measles,76,2,0,16,43,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Mpox,47,7,0,13,26,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Acute Flaccid Paralysis,67,0,0,23,56,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Coronavirus Disease,42,0,0,4,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,Diphtheria,111,96,9,4,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,8,National Influenza Sentinel Surveillance,42,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/2/8
+2025,9,Lassa Fever,236,29,5,13,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Cerebrospinal Meningitis,188,7,28,8,39,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Yellow Fever,47,0,0,24,45,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Cholera,5,3,0,3,3,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Measles,436,80,0,35,194,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Mpox,47,13,0,17,29,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Acute Flaccid Paralysis,181,0,0,31,181,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Coronavirus Disease,75,3,0,5,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,Diphtheria,98,89,8,5,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,9,National Influenza Sentinel Surveillance,75,5,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/9
+2025,10,Lassa Fever,232,28,3,13,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Cerebrospinal Meningitis,309,11,36,15,51,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Yellow Fever,19,0,0,12,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Cholera,21,2,0,5,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Measles,285,50,0,32,156,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Mpox,48,9,0,16,29,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Acute Flaccid Paralysis,166,0,0,30,166,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Coronavirus Disease,46,1,0,4,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,Diphtheria,108,54,6,6,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,10,National Influenza Sentinel Surveillance,46,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/10
+2025,11,Lassa Fever,262,40,10,10,23,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Cerebrospinal Meningitis,571,37,43,13,55,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Yellow Fever,3,0,0,3,3,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Cholera,21,2,0,4,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Measles,222,26,0,28,132,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Mpox,53,10,0,15,34,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Acute Flaccid Paralysis,131,0,0,24,131,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Coronavirus Disease,56,2,0,4,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,Diphtheria,33,7,2,5,5,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,11,National Influenza Sentinel Surveillance,56,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/11
+2025,12,Lassa Fever,242,41,6,12,21,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Cerebrospinal Meningitis,535,38,31,12,49,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Yellow Fever,44,0,0,20,37,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Cholera,19,0,0,5,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Measles,78,11,0,20,50,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Mpox,39,7,0,14,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Acute Flaccid Paralysis,107,0,0,30,107,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Coronavirus Disease,62,2,0,7,26,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,Diphtheria,18,3,2,3,10,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,12,National Influenza Sentinel Surveillance,61,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/12
+2025,13,Lassa Fever,315,14,3,12,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Cerebrospinal Meningitis,372,30,27,13,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Yellow Fever,31,0,0,16,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Cholera,2,0,0,2,2,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Measles,218,39,0,30,138,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Mpox,41,3,1,15,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Acute Flaccid Paralysis,33,0,0,17,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,Diphtheria,71,33,5,6,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,13,National Influenza Sentinel Surveillance,36,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/3/13
+2025,14,Lassa Fever,246,15,5,10,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Cerebrospinal Meningitis,387,32,21,15,45,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Yellow Fever,54,0,0,22,40,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Cholera,50,1,1,7,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Measles,257,54,0,31,142,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Mpox,49,16,0,15,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Acute Flaccid Paralysis,12,0,0,11,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Coronavirus Disease,71,0,0,5,34,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,Diphtheria,91,81,5,5,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,14,National Influenza Sentinel Surveillance,74,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/14
+2025,15,Lassa Fever,231,12,1,12,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Cerebrospinal Meningitis,334,12,15,8,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Yellow Fever,47,0,0,22,31,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Cholera,50,1,1,7,9,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Measles,248,65,0,32,130,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Mpox,22,6,0,10,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Acute Flaccid Paralysis,121,0,0,29,121,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,Diphtheria,73,60,1,5,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,15,National Influenza Sentinel Surveillance,75,5,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/15
+2025,16,Lassa Fever,258,10,3,10,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Cerebrospinal Meningitis,319,25,13,14,38,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Yellow Fever,40,0,0,19,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Cholera,52,0,2,7,9,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Measles,213,33,0,30,109,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Mpox,24,2,0,10,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Acute Flaccid Paralysis,111,0,0,20,111,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,Diphtheria,49,41,6,7,21,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,16,National Influenza Sentinel Surveillance,97,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/16
+2025,17,Lassa Fever,160,11,3,13,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Cerebrospinal Meningitis,178,30,4,13,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Yellow Fever,26,0,0,14,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Cholera,31,1,1,5,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Measles,189,36,0,27,108,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Mpox,47,6,0,11,23,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Acute Flaccid Paralysis,159,0,0,30,159,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,Diphtheria,45,33,3,9,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,17,National Influenza Sentinel Surveillance,94,6,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/4/17
+2025,18,Lassa Fever,209,10,3,10,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Cerebrospinal Meningitis,183,13,3,12,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Yellow Fever,26,0,0,12,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Cholera,35,2,1,6,10,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Measles,168,21,0,30,97,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Mpox,9,2,0,6,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Acute Flaccid Paralysis,107,0,0,27,107,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,Diphtheria,67,58,2,6,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,18,National Influenza Sentinel Surveillance,103,7,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/18
+2025,19,Lassa Fever,82,3,2,7,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Cerebrospinal Meningitis,141,10,1,10,11,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Yellow Fever,21,0,0,9,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Cholera,62,1,5,9,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Measles,181,27,0,25,93,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Mpox,16,3,0,7,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Acute Flaccid Paralysis,105,0,0,27,105,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,Diphtheria,50,41,1,5,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,19,National Influenza Sentinel Surveillance,42,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/19
+2025,20,Lassa Fever,155,13,1,10,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Cerebrospinal Meningitis,116,1,4,13,161,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Yellow Fever,2,0,0,2,2,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Cholera,65,0,1,10,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Measles,146,19,0,25,86,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Mpox,23,10,0,10,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Acute Flaccid Paralysis,66,0,0,26,66,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,Diphtheria,28,17,1,5,10,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,20,National Influenza Sentinel Surveillance,87,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/20
+2025,21,Lassa Fever,124,6,0,11,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Cerebrospinal Meningitis,16,0,0,9,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Yellow Fever,43,0,0,20,35,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Cholera,50,0,1,11,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Measles,724,577,0,30,125,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Mpox,16,2,0,12,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Acute Flaccid Paralysis,81,0,0,23,81,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,Diphtheria,162,115,10,4,11,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,21,National Influenza Sentinel Surveillance,113,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/5/21
+2025,22,Lassa Fever,155,8,0,6,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Cerebrospinal Meningitis,11,0,0,5,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Yellow Fever,30,0,1,18,30,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Cholera,26,0,0,5,10,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Measles,255,169,0,29,92,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Mpox,15,3,0,7,10,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Acute Flaccid Paralysis,62,0,0,22,62,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,Diphtheria,138,86,3,3,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,22,National Influenza Sentinel Surveillance,53,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/22
+2025,23,Lassa Fever,146,11,1,10,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Cerebrospinal Meningitis,4,0,0,1,1,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Yellow Fever,31,0,0,17,26,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Cholera,11,0,0,4,7,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Measles,305,230,0,26,73,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Mpox,26,10,0,10,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Acute Flaccid Paralysis,35,0,0,17,35,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,Diphtheria,141,91,4,10,31,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,23,National Influenza Sentinel Surveillance,59,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/23
+2025,24,Lassa Fever,138,8,2,9,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Cerebrospinal Meningitis,2,0,0,2,2,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Yellow Fever,46,0,0,22,36,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Cholera,1,0,0,1,1,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Measles,270,171,0,29,97,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Mpox,22,11,0,9,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Acute Flaccid Paralysis,16,0,0,3,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,Diphtheria,170,90,3,10,51,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,24,National Influenza Sentinel Surveillance,58,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/24
+2025,25,Lassa Fever,197,10,0,13,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Yellow Fever,34,0,0,19,29,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Cholera,306,2,9,9,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Measles,208,120,0,22,73,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Mpox,20,7,0,8,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Acute Flaccid Paralysis,2,0,0,1,1,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,Diphtheria,173,97,6,11,53,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,25,National Influenza Sentinel Surveillance,80,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/25
+2025,26,Lassa Fever,148,9,3,13,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Yellow Fever,37,0,0,23,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Cholera,420,0,11,12,25,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Measles,198,128,0,25,72,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Mpox,19,13,0,8,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Acute Flaccid Paralysis,143,0,0,27,143,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,Diphtheria,162,105,8,10,40,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,26,National Influenza Sentinel Surveillance,62,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/6/26
+2025,27,Lassa Fever,149,11,3,13,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Yellow Fever,41,0,0,19,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Cholera,547,1,12,13,31,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Measles,105,43,0,23,54,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Mpox,28,13,0,11,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Acute Flaccid Paralysis,121,0,0,31,121,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,Diphtheria,274,198,17,10,50,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,27,National Influenza Sentinel Surveillance,102,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/27
+2025,28,Lassa Fever,265,11,1,9,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Yellow Fever,42,0,0,23,35,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Cholera,538,0,8,13,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Measles,63,14,0,17,42,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Mpox,26,7,0,9,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Acute Flaccid Paralysis,110,0,0,21,110,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,Diphtheria,252,154,22,11,49,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,28,National Influenza Sentinel Surveillance,90,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/28
+2025,29,Lassa Fever,120,11,3,10,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Yellow Fever,25,0,0,18,23,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Cholera,660,0,10,12,33,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Measles,22,4,0,11,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Mpox,9,3,0,5,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Acute Flaccid Paralysis,76,0,0,26,76,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,Diphtheria,107,29,3,9,32,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,29,National Influenza Sentinel Surveillance,66,4,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/29
+2025,30,Lassa Fever,91,3,0,8,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Yellow Fever,34,0,0,16,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Cholera,702,0,12,13,34,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Measles,98,38,0,23,58,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Mpox,15,3,0,6,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Acute Flaccid Paralysis,113,0,0,26,113,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,Diphtheria,237,185,14,10,44,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,30,National Influenza Sentinel Surveillance,113,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/7/30
+2025,31,Lassa Fever,96,9,1,11,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Yellow Fever,31,0,0,16,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Cholera,734,0,13,8,27,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Measles,78,23,0,21,50,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Mpox,22,10,0,10,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Acute Flaccid Paralysis,117,0,0,27,117,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,Diphtheria,302,260,32,8,39,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,31,National Influenza Sentinel Surveillance,75,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/31
+2025,32,Lassa Fever,86,12,3,6,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Yellow Fever,28,0,0,15,21,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Cholera,970,0,18,7,25,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Measles,77,20,0,21,49,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Mpox,35,13,0,13,20,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Acute Flaccid Paralysis,106,0,0,28,106,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,Diphtheria,293,243,34,8,39,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,32,National Influenza Sentinel Surveillance,134,4,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/32
+2025,33,Lassa Fever,94,5,0,12,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Yellow Fever,20,0,0,10,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Cholera,519,0,19,3,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Measles,22,4,0,12,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Mpox,13,9,0,7,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Acute Flaccid Paralysis,115,0,0,27,115,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,Diphtheria,182,160,12,8,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,33,National Influenza Sentinel Surveillance,69,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/33
+2025,34,Lassa Fever,126,3,1,13,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Yellow Fever,27,0,0,12,21,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Cholera,647,0,17,9,26,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Measles,7,2,0,3,4,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Mpox,45,25,0,10,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Acute Flaccid Paralysis,89,0,0,19,89,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,Diphtheria,114,105,6,2,6,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,34,National Influenza Sentinel Surveillance,110,4,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/34
+2025,35,Lassa Fever,125,10,2,10,15,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Yellow Fever,9,0,0,7,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Cholera,459,7,2,11,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Measles,1,0,0,1,1,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Mpox,26,6,0,11,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Acute Flaccid Paralysis,28,0,0,13,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,Diphtheria,166,102,6,5,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,35,National Influenza Sentinel Surveillance,64,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/8/35
+2025,36,Lassa Fever,147,13,4,9,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Yellow Fever,31,0,0,15,24,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Cholera,312,0,1,9,21,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Measles,29,5,0,8,17,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Mpox,28,9,0,10,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Acute Flaccid Paralysis,63,0,0,22,63,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,Diphtheria,47,36,0,3,8,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,36,National Influenza Sentinel Surveillance,42,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/36
+2025,37,Lassa Fever,146,11,2,11,14,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Yellow Fever,13,1,0,11,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Cholera,303,0,9,6,16,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Measles,3,0,0,2,2,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Mpox,25,7,0,11,19,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Acute Flaccid Paralysis,22,0,0,13,22,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,Diphtheria,2,0,0,1,1,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,37,National Influenza Sentinel Surveillance,53,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/37
+2025,38,Lassa Fever,118,11,2,11,13,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Cerebrospinal Meningitis,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Yellow Fever,3,0,0,3,3,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Cholera,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Measles,0,0,0,0,0,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Mpox,24,7,0,9,18,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Acute Flaccid Paralysis,12,0,0,9,12,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,Diphtheria,73,47,2,7,28,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,38,National Influenza Sentinel Surveillance,11,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/38
+2025,39,Lassa Fever,117,4,0,14,31,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Cerebrospinal Meningitis,0,0,0,0,0,4573,82,316,6.9,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Yellow Fever,32,0,0,16,28,2027,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Cholera,584,1,5,10,22,18002,149,381,2.1,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Measles,14,5,0,4,10,18285,11517,76,0.4,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Mpox,41,10,0,5,25,1361,358,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Acute Flaccid Paralysis,116,0,0,30,88,6815,21,11,0.2,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Coronavirus Disease,58,0,0,6,38,2946,55,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,Diphtheria,122,102,10,5,12,9886,6821,724,7.3,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,39,National Influenza Sentinel Surveillance,58,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/9/39
+2025,40,Lassa Fever,119,13,4,7,24,8044,924,172,18.6,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Cerebrospinal Meningitis,62,0,4,6,9,4635,82,320,6.9,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Yellow Fever,46,0,0,17,39,2106,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Cholera,1137,2,0,11,21,19613,130,433,2.2,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Measles,70,15,0,15,52,26237,19160,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Mpox,22,1,0,1,15,1384,359,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Acute Flaccid Paralysis,157,1,2,31,110,7270,27,13,0.2,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Coronavirus Disease,34,0,0,3,23,3009,58,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,Diphtheria,394,346,16,12,37,12249,8357,906,7.4,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,40,National Influenza Sentinel Surveillance,34,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/10/40
+2025,41,Lassa Fever,115,11,2,14,38,8159,935,174,18.6,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Cerebrospinal Meningitis,6,0,0,3,4,4641,82,320,6.9,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Yellow Fever,45,0,0,21,38,2151,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Cholera,690,0,18,8,24,20303,130,451,2.2,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Measles,45,4,0,15,36,26282,19164,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Mpox,38,5,0,5,24,1422,364,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Acute Flaccid Paralysis,144,0,0,28,101,7414,27,13,0.2,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Coronavirus Disease,83,0,0,4,41,3092,58,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,Diphtheria,389,333,16,10,35,12638,8690,922,7.3,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,41,National Influenza Sentinel Surveillance,83,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/10/41
+2025,42,Lassa Fever,118,8,1,11,29,8277,943,175,18.6,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Cerebrospinal Meningitis,6,0,0,4,6,4647,82,320,6.9,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Yellow Fever,42,0,0,17,33,2193,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Cholera,233,0,1,7,17,20536,130,452,2.2,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Measles,20,1,0,10,15,26302,19165,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Mpox,20,4,0,2,12,1442,368,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Acute Flaccid Paralysis,165,1,0,28,97,7579,28,13,0.2,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Coronavirus Disease,106,0,0,6,40,3198,58,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,Diphtheria,380,299,22,9,37,13018,8989,944,7.3,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,42,National Influenza Sentinel Surveillance,106,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/10/42
+2025,43,Lassa Fever,99,11,1,9,28,8376,954,176,18.4,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Cerebrospinal Meningitis,3,0,0,3,3,4650,82,320,6.9,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Yellow Fever,50,0,0,22,45,2243,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Cholera,246,0,5,7,16,20782,130,457,2.2,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Measles,8,0,0,4,5,26310,19165,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Mpox,24,10,0,5,15,1466,378,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Acute Flaccid Paralysis,121,0,1,28,90,7700,28,14,0.2,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Coronavirus Disease,107,0,0,,29,3305,58,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,Diphtheria,336,283,18,11,39,13354,9272,962,7.2,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,43,National Influenza Sentinel Surveillance,107,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/10/43
+2025,44,Lassa Fever,96,12,1,13,30,8472,966,177,18.3,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Cerebrospinal Meningitis,1,0,0,1,1,4651,82,320,6.9,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Yellow Fever,34,0,0,11,26,2277,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Cholera,125,2,8,8,15,20907,132,465,2.2,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Measles,0,0,0,0,0,26310,19165,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Mpox,38,6,0,4,21,1504,384,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Acute Flaccid Paralysis,108,0,0,26,70,7808,28,14,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Coronavirus Disease,149,1,0,8,51,3454,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,Diphtheria,116,99,4,6,13,13470,9371,966,7.2,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,44,National Influenza Sentinel Surveillance,149,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/11/44
+2025,45,Lassa Fever,84,10,1,2,16,8556,976,178,18.2,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Cerebrospinal Meningitis,1,0,0,1,1,4652,82,320,6.9,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Yellow Fever,15,0,0,12,14,2292,19,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Cholera,39,0,0,8,9,20946,132,465,2.2,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Measles,0,0,0,0,0,26310,19165,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Mpox,48,18,0,8,24,1552,402,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Acute Flaccid Paralysis,111,0,1,26,76,7919,28,15,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Coronavirus Disease,0,0,0,0,0,3454,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,Diphtheria,145,118,1,4,12,13615,9489,967,7.1,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,45,National Influenza Sentinel Surveillance,0,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/11/45
+2025,46,Lassa Fever,126,19,0,3,29,8682,995,178,17.9,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Cerebrospinal Meningitis,4,0,0,4,4,4673,82,321,6.9,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Yellow Fever,36,0,0,13,31,2215,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Cholera,94,0,0,6,8,21318,134,465,2.2,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Measles,15,0,0,6,8,26861,19213,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Mpox,24,1,0,1,12,1576,403,4,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Acute Flaccid Paralysis,133,0,1,27,85,8248,28,16,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Coronavirus Disease,26,0,0,4,20,3504,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,Diphtheria,874,738,24,8,47,28323,21157,1881,6.6,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,46,National Influenza Sentinel Surveillance,26,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/11/46
+2025,47,Lassa Fever,119,17,0,10,30,8801,1012,178,17.6,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Cerebrospinal Meningitis,0,0,0,0,0,4673,82,321,6.9,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Yellow Fever,47,0,0,20,31,2262,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Cholera,101,0,0,4,4,21419,134,465,2.2,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Measles,2,0,0,1,2,26863,19213,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Mpox,46,8,0,6,28,1622,411,4,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Acute Flaccid Paralysis,174,0,0,29,74,8422,28,16,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Coronavirus Disease,27,0,0,3,17,3531,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,Diphtheria,736,679,29,9,41,29059,21836,1910,6.6,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,47,National Influenza Sentinel Surveillance,27,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/11/47
+2025,48,Lassa Fever,97,24,0,11,28,8903,1036,178,17.2,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Cerebrospinal Meningitis,7,0,1,4,6,4690,82,323,6.9,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Yellow Fever,35,0,0,13,30,2297,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Cholera,135,0,2,6,9,21589,147,479,2.2,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Measles,86,0,0,20,56,27298,19225,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Mpox,48,9,0,6,23,1681,420,4,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Acute Flaccid Paralysis,98,1,0,27,69,8520,29,16,0.2,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Coronavirus Disease,22,0,0,2,8,3562,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,Diphtheria,644,584,13,7,37,29694,22412,1923,6.5,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,48,National Influenza Sentinel Surveillance,5,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/11/48
+2025,49,Lassa Fever,145,34,0,14,29,9048,1070,178,16.6,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Cerebrospinal Meningitis,4,0,1,4,4,4694,82,324,6.9,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Yellow Fever,20,0,0,11,15,2317,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Cholera,141,0,2,5,6,21730,147,481,2.2,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Measles,94,0,0,16,57,27392,19225,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Mpox,16,3,0,2,7,1697,423,4,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Acute Flaccid Paralysis,72,0,2,25,51,8592,29,18,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Coronavirus Disease,9,0,0,1,4,3571,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,Diphtheria,551,512,8,7,39,30245,22924,1923,6.4,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,49,National Influenza Sentinel Surveillance,0,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/12/49
+2025,50,Lassa Fever,123,28,0,7,29,9171,1098,178,16.2,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Cerebrospinal Meningitis,15,0,4,6,7,4709,82,328,7.0,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Yellow Fever,2,0,0,1,1,2319,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Cholera,125,1,0,7,8,21855,148,481,2.2,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Measles,31,0,0,8,20,27423,19225,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Mpox,33,3,0,3,18,1730,426,4,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Acute Flaccid Paralysis,59,0,0,23,38,8651,29,18,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Coronavirus Disease,8,0,0,1,2,3579,59,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,Diphtheria,444,422,3,6,28,30689,23346,1934,6.3,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,50,National Influenza Sentinel Surveillance,0,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/12/50
+2025,51,Lassa Fever,117,23,0,13,41,9288,1121,178,15.9,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Cerebrospinal Meningitis,26,0,4,4,4,4735,82,332,7.0,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Yellow Fever,0,0,0,0,0,2319,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Cholera,11,2,0,4,5,21866,150,481,2.2,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Measles,6,0,0,3,5,27429,19225,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Mpox,34,4,0,3,19,1764,430,4,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Acute Flaccid Paralysis,18,0,0,12,13,8669,29,18,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Coronavirus Disease,9,1,0,1,2,3588,60,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,Diphtheria,283,281,4,3,16,30972,23627,1938,6.3,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,51,National Influenza Sentinel Surveillance,0,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/12/51
+2025,52,Lassa Fever,101,27,0,9,34,9389,1148,178,15.5,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Cerebrospinal Meningitis,8,0,0,3,4,4743,82,332,7.0,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Yellow Fever,0,0,0,0,0,2319,8,6,0.3,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Cholera,7,5,0,2,2,21873,155,481,2.2,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Measles,1,0,0,1,1,27430,19225,153,0.6,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Mpox,23,3,0,2,13,1787,433,4,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Acute Flaccid Paralysis,0,0,0,0,0,8669,29,18,0.2,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Coronavirus Disease,0,0,0,0,0,3588,60,0,0.0,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,Diphtheria,57,57,0,2,6,31029,23684,1938,6.2,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2025,52,National Influenza Sentinel Surveillance,0,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2025/12/52
+2026,1,Lassa Fever,104,21,9,8,26,104,21,9,42.9,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Cerebrospinal Meningitis,12,1,1,3,5,12,1,1,8.3,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Yellow Fever,23,0,0,11,15,23,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Cholera,16,11,0,1,1,16,11,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Measles,74,15,0,23,49,74,15,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Mpox,7,3,0,4,5,7,3,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Acute Flaccid Paralysis,12,0,1,10,12,12,0,1,8.3,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Coronavirus Disease,1,0,0,1,1,1,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,Diphtheria,461,371,24,13,48,461,371,24,5.2,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,1,National Influenza Sentinel Surveillance,1,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/1/1
+2026,2,Lassa Fever,144,33,2,13,40,248,54,11,20.4,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Cerebrospinal Meningitis,20,0,0,9,11,32,1,1,3.1,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Yellow Fever,22,0,0,12,17,45,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Cholera,55,13,0,2,3,71,24,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Measles,147,38,0,30,92,221,53,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Mpox,16,0,0,7,12,23,3,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Acute Flaccid Paralysis,46,0,0,18,39,58,0,1,1.7,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Coronavirus Disease,14,0,0,3,10,15,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,Diphtheria,529,420,12,10,56,990,791,36,3.6,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,2,National Influenza Sentinel Surveillance,10,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/1/2
+2026,3,Lassa Fever,162,41,8,14,43,410,95,19,20.0,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Cerebrospinal Meningitis,11,1,1,6,10,43,2,2,4.7,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Yellow Fever,16,0,0,9,15,61,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Cholera,56,11,0,2,3,127,35,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Measles,116,36,0,31,75,337,89,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Mpox,22,3,0,11,16,45,6,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Acute Flaccid Paralysis,27,0,0,19,26,85,0,1,1.2,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Coronavirus Disease,13,0,0,2,12,28,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,Diphtheria,517,454,18,10,50,1507,1245,54,3.6,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,3,National Influenza Sentinel Surveillance,11,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/1/3
+2026,4,Lassa Fever,189,28,7,14,43,599,123,26,21.1,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Cerebrospinal Meningitis,16,0,5,6,10,59,2,7,11.9,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Yellow Fever,8,0,0,6,7,69,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Cholera,5,0,0,1,1,132,35,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Measles,83,19,0,22,54,420,108,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Mpox,12,1,0,5,9,57,7,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Acute Flaccid Paralysis,3,0,0,2,2,88,0,1,1.1,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Coronavirus Disease,7,0,0,2,5,35,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,Diphtheria,443,400,18,12,50,1950,1645,72,3.7,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,4,National Influenza Sentinel Surveillance,7,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/1/4
+2026,5,Lassa Fever,155,42,10,11,40,770,166,36,21.7,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Cerebrospinal Meningitis,31,0,3,10,15,113,0,11,9.7,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Yellow Fever,18,0,0,7,12,87,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Cholera,9,1,0,4,6,266,63,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Measles,168,108,0,32,100,664,557,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Mpox,19,0,0,9,13,81,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Acute Flaccid Paralysis,0,0,0,0,0,89,0,1,1.1,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Coronavirus Disease,18,0,0,1,14,53,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,Diphtheria,305,244,12,13,51,2330,1965,93,4.0,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,5,National Influenza Sentinel Surveillance,18,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/2/5
+2026,6,Lassa Fever,309,78,15,20,80,1079,244,51,20.9,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Cerebrospinal Meningitis,37,0,1,13,22,150,0,12,8.0,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Yellow Fever,24,0,0,15,19,111,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Cholera,9,3,0,3,5,275,66,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Measles,189,132,0,28,112,853,689,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Mpox,12,0,0,8,12,93,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Acute Flaccid Paralysis,24,0,0,13,22,113,0,1,0.9,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Coronavirus Disease,14,2,0,1,9,67,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,Diphtheria,325,229,7,13,33,2655,2194,100,3.8,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,6,National Influenza Sentinel Surveillance,14,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/2/6
+2026,7,Lassa Fever,464,83,0,28,110,1543,327,51,15.6,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Cerebrospinal Meningitis,43,0,3,10,22,193,0,15,7.8,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Yellow Fever,22,0,0,14,20,133,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Cholera,2,0,0,2,2,277,66,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Measles,205,171,0,30,110,1058,860,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Mpox,14,0,0,4,10,107,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Acute Flaccid Paralysis,70,0,0,21,64,183,0,1,0.5,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Coronavirus Disease,22,0,0,2,18,89,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,Diphtheria,242,206,2,9,18,2897,2400,102,3.5,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,7,National Influenza Sentinel Surveillance,22,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/2/7
+2026,8,Lassa Fever,446,77,0,26,108,1989,404,51,12.6,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Cerebrospinal Meningitis,21,0,4,8,12,214,0,19,8.9,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Yellow Fever,19,0,0,12,16,152,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Cholera,8,0,0,2,2,285,66,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Measles,174,169,0,30,104,1232,1029,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Mpox,10,2,0,5,7,117,10,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Acute Flaccid Paralysis,60,0,0,23,53,243,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Coronavirus Disease,77,4,0,1,26,166,6,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,Diphtheria,218,190,1,11,20,3115,2590,103,3.3,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,8,National Influenza Sentinel Surveillance,77,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/2/8
+2026,9,Lassa Fever,522,74,14,28,115,2525,478,108,22.6,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Cerebrospinal Meningitis,13,0,1,7,10,227,0,20,8.8,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Yellow Fever,13,0,0,5,11,165,2,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Cholera,1,0,0,1,1,286,66,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Measles,164,158,0,32,105,1396,1187,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Mpox,6,0,0,3,4,123,10,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Acute Flaccid Paralysis,37,0,0,19,29,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Coronavirus Disease,16,0,0,1,6,182,6,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,Diphtheria,110,87,1,6,12,3225,2677,104,3.2,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,9,National Influenza Sentinel Surveillance,97,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/3/9
+2026,10,Lassa Fever,351,42,7,30,99,2878,520,115,22.1,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Cerebrospinal Meningitis,48,0,10,10,21,303,0,33,10.9,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Yellow Fever,35,1,0,14,26,303,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Cholera,5,0,0,4,5,339,85,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Measles,137,132,0,25,80,1550,1387,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Mpox,14,0,0,8,12,171,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Acute Flaccid Paralysis,0,0,0,0,0,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Coronavirus Disease,42,0,0,5,24,397,7,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,Diphtheria,681,594,5,13,50,6166,5302,154,2.5,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,10,National Influenza Sentinel Surveillance,42,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/3/10
+2026,11,Lassa Fever,423,66,12,27,95,3301,586,127,21.7,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Cerebrospinal Meningitis,52,0,9,9,17,355,0,42,11.8,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Yellow Fever,24,0,0,10,19,327,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Cholera,4,0,0,3,3,343,85,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Measles,119,115,0,25,76,1669,1502,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Mpox,23,2,0,10,15,194,16,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Acute Flaccid Paralysis,0,0,0,0,0,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Coronavirus Disease,52,0,0,3,25,449,7,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,Diphtheria,564,472,9,12,48,6730,5774,163,2.4,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,11,National Influenza Sentinel Surveillance,52,3,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/3/11
+2026,12,Lassa Fever,272,51,14,21,66,3573,637,141,22.1,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Cerebrospinal Meningitis,48,0,3,11,23,403,0,45,11.2,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Yellow Fever,35,0,0,14,28,362,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Cholera,5,0,0,4,4,348,85,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Measles,123,119,0,26,81,1792,1621,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Mpox,11,5,0,6,10,205,21,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Acute Flaccid Paralysis,0,0,0,0,0,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Coronavirus Disease,30,0,0,2,14,479,7,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,Diphtheria,428,381,11,10,34,7158,6155,174,2.4,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,12,National Influenza Sentinel Surveillance,30,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/3/12
+2026,13,Lassa Fever,286,30,5,19,75,3859,667,146,21.9,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Cerebrospinal Meningitis,110,0,12,8,23,513,0,57,11.1,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Yellow Fever,26,0,0,17,24,388,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Cholera,43,1,0,14,27,391,86,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Measles,105,96,0,28,70,1897,1717,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Mpox,11,0,0,4,8,216,21,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Acute Flaccid Paralysis,0,0,0,0,0,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Coronavirus Disease,44,1,0,3,18,523,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,Diphtheria,481,430,6,13,35,7639,6585,180,2.4,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,13,National Influenza Sentinel Surveillance,47,9,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/3/13
+2026,14,Lassa Fever,173,23,3,21,57,4032,690,149,21.6,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Cerebrospinal Meningitis,63,0,11,7,24,576,0,68,11.8,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Yellow Fever,15,0,0,9,13,403,6,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Cholera,15,0,0,8,9,406,86,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Measles,79,70,0,19,43,1976,1787,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Mpox,7,0,0,6,7,223,21,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Acute Flaccid Paralysis,0,0,0,0,0,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Coronavirus Disease,28,0,0,3,16,551,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,Diphtheria,288,235,2,9,21,7927,6820,182,2.3,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,14,National Influenza Sentinel Surveillance,28,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/4/14
+2026,15,Lassa Fever,185,26,0,17,48,4217,716,149,20.8,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Cerebrospinal Meningitis,56,0,4,10,18,632,0,72,11.4,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Yellow Fever,23,0,0,16,22,426,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Cholera,0,0,0,0,0,406,86,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Measles,73,65,0,16,43,2049,1852,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Mpox,12,0,0,7,11,235,21,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Acute Flaccid Paralysis,0,0,0,0,0,280,0,1,0.4,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Coronavirus Disease,28,0,0,2,11,579,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,Diphtheria,289,256,5,11,26,8216,7076,187,2.3,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,15,National Influenza Sentinel Surveillance,47,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/4/15
+2026,16,Lassa Fever,288,29,0,17,61,4505,745,149,20.0,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Cerebrospinal Meningitis,75,0,7,9,18,707,0,79,11.2,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Yellow Fever,4,0,0,4,4,430,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Cholera,2,0,0,2,2,408,86,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Measles,8,5,0,4,5,2057,1857,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Mpox,7,1,0,4,4,242,22,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Acute Flaccid Paralysis,39,0,0,19,36,319,0,1,0.3,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Coronavirus Disease,56,0,0,3,13,635,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,Diphtheria,205,147,3,5,16,8421,7223,190,2.3,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,16,National Influenza Sentinel Surveillance,56,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/4/16
+2026,17,Lassa Fever,162,9,0,19,54,4666,754,149,19.8,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Cerebrospinal Meningitis,104,0,6,10,23,814,0,85,10.4,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Yellow Fever,25,0,0,17,23,517,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Cholera,11,1,0,2,5,455,105,1,0.2,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Measles,87,8,1,9,23,5211,268,108,2.1,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Mpox,13,1,0,6,11,302,28,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Acute Flaccid Paralysis,121,0,0,28,103,1765,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Coronavirus Disease,42,1,0,5,22,735,9,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,Diphtheria,266,171,0,7,23,9575,8155,201,2.1,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,17,National Influenza Sentinel Surveillance,36,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/4/17
+2026,18,Lassa Fever,200,23,0,18,56,4866,777,191,24.6,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Cerebrospinal Meningitis,232,0,12,9,23,1046,0,97,9.3,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Yellow Fever,22,0,0,14,20,539,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Cholera,15,7,1,4,7,470,112,2,0.4,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Measles,77,11,0,13,37,5288,279,108,2.0,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Mpox,14,0,0,8,11,316,28,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Acute Flaccid Paralysis,168,0,0,29,117,1933,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Coronavirus Disease,52,1,0,4,23,787,10,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,Diphtheria,204,142,1,8,22,9779,8297,202,2.1,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,18,National Influenza Sentinel Surveillance,50,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/5/18
+2026,19,Lassa Fever,180,17,1,21,58,5046,794,204,25.7,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Cerebrospinal Meningitis,178,0,3,13,25,1224,0,100,8.2,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Yellow Fever,23,0,0,11,21,562,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Cholera,33,25,0,3,5,503,137,2,0.4,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Measles,60,15,0,10,35,5348,294,108,2.0,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Mpox,17,2,0,11,15,333,30,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Acute Flaccid Paralysis,195,0,0,31,145,2128,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Coronavirus Disease,62,1,0,4,29,849,11,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,Diphtheria,151,106,3,6,16,9930,8403,205,2.1,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,19,National Influenza Sentinel Surveillance,62,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/5/19
+2026,20,Lassa Fever,189,24,4,16,50,5235,818,149,18.2,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Cerebrospinal Meningitis,191,0,3,12,21,1415,0,103,7.3,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Yellow Fever,20,0,0,11,17,582,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Cholera,58,3,0,5,8,561,140,2,0.4,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Measles,62,0,0,5,16,5410,294,108,2.0,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Mpox,10,1,0,5,8,343,31,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Acute Flaccid Paralysis,142,0,0,28,111,2270,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Coronavirus Disease,48,0,0,5,16,897,11,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,Diphtheria,84,47,0,4,11,10014,8450,205,2.0,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,20,National Influenza Sentinel Surveillance,48,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/5/20
+2026,21,Lassa Fever,152,11,0,14,44,5387,829,208,25.1,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Cerebrospinal Meningitis,129,0,0,10,16,1544,0,103,6.7,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Yellow Fever,12,0,0,6,10,594,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Cholera,34,15,2,3,7,595,155,4,0.7,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Measles,28,2,0,7,13,5438,296,108,2.0,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Mpox,14,2,0,7,11,357,33,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Acute Flaccid Paralysis,118,0,0,27,93,2388,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Coronavirus Disease,33,0,0,3,12,930,11,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,Diphtheria,110,65,17,8,13,10124,8515,222,2.2,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,21,National Influenza Sentinel Surveillance,33,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/5/21
+2026,22,Lassa Fever,131,14,2,11,39,5518,843,210,25.0,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Cerebrospinal Meningitis,79,0,0,6,10,1623,0,103,6.3,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Yellow Fever,2,0,0,2,2,596,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Cholera,42,33,1,3,9,637,188,5,0.8,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Measles,40,0,2,3,10,5478,296,110,2.0,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Mpox,10,1,0,7,10,367,34,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Acute Flaccid Paralysis,54,0,0,20,49,2442,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Coronavirus Disease,39,0,0,4,17,969,11,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,Diphtheria,77,39,6,6,14,10201,8554,228,2.2,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,22,National Influenza Sentinel Surveillance,39,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/5/22
+2026,23,Lassa Fever,143,13,4,17,46,5661,856,214,25.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Cerebrospinal Meningitis,14,0,1,6,11,1637,0,104,6.4,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Yellow Fever,0,0,0,0,0,596,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Cholera,59,31,2,3,16,696,219,7,1.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Measles,13,4,0,5,10,5491,300,110,2.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Mpox,17,1,0,7,13,384,35,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Acute Flaccid Paralysis,71,0,0,24,58,2513,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Coronavirus Disease,47,1,0,3,19,1016,12,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,Diphtheria,47,19,2,5,11,10248,8573,230,2.2,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,23,National Influenza Sentinel Surveillance,47,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/6/23
+2026,24,Lassa Fever,150,13,0,14,39,5811,869,214,24.6,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Cerebrospinal Meningitis,1,0,0,1,1,1638,0,104,6.3,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Yellow Fever,0,0,0,0,0,596,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Cholera,272,243,6,4,9,968,462,13,1.3,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Measles,0,0,0,0,0,5491,300,110,2.0,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Mpox,7,0,0,5,5,391,35,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Acute Flaccid Paralysis,76,0,0,23,60,2589,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Coronavirus Disease,49,0,0,3,7,1065,12,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,Diphtheria,25,10,1,5,9,10273,8583,231,2.2,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,24,National Influenza Sentinel Surveillance,70,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/6/24
+2026,25,Lassa Fever,150,22,0,16,49,5961,891,149,16.7,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Cerebrospinal Meningitis,0,0,0,0,0,1638,0,104,6.3,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Yellow Fever,0,0,0,0,0,596,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Cholera,385,314,8,4,11,1353,776,21,1.6,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Measles,0,0,0,0,0,5491,300,110,2.0,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Mpox,9,1,0,4,7,400,36,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Acute Flaccid Paralysis,46,0,0,19,38,2635,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Coronavirus Disease,14,0,0,2,4,1079,12,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,Diphtheria,3,2,1,1,1,10276,8585,232,2.3,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,25,National Influenza Sentinel Surveillance,71,1,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/6/25
+2026,26,Lassa Fever,210,31,2,16,44,6172,922,220,23.9,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Cerebrospinal Meningitis,6,0,0,5,5,1632,0,105,6.4,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Yellow Fever,6,0,0,6,6,683,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Cholera,158,142,17,3,8,1531,927,36,2.4,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Measles,42,0,0,14,29,6768,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Mpox,7,0,0,5,7,413,37,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Acute Flaccid Paralysis,55,0,0,20,44,2906,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Coronavirus Disease,37,0,0,3,11,1221,13,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,Diphtheria,1,1,0,1,1,10341,8603,237,2.3,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,26,National Influenza Sentinel Surveillance,37,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/6/26
+2026,27,Lassa Fever,154,14,0,14,42,6326,936,220,23.5,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Cerebrospinal Meningitis,4,0,0,3,4,1636,0,105,6.4,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Yellow Fever,1,0,0,1,1,683,4,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Cholera,139,130,0,2,4,1670,1057,36,2.2,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Measles,27,0,0,12,15,6795,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Mpox,3,1,0,2,3,416,38,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Acute Flaccid Paralysis,11,0,0,7,10,2917,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Coronavirus Disease,4,0,0,1,3,1225,13,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,Diphtheria,4,1,0,2,3,10345,8604,237,2.3,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,27,National Influenza Sentinel Surveillance,4,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/7/27
+2026,28,Lassa Fever,221,25,4,20,56,6559,963,229,23.8,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Cerebrospinal Meningitis,9,0,0,6,6,1617,0,105,6.5,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Yellow Fever,0,0,0,0,0,645,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Cholera,299,287,3,7,10,2251,1484,57,2.5,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Measles,80,0,0,17,38,7143,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Mpox,14,0,0,4,8,439,39,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Acute Flaccid Paralysis,87,0,1,25,74,3679,0,1,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Coronavirus Disease,52,0,0,2,10,1353,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,Diphtheria,56,12,7,8,23,12136,10000,314,2.6,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,28,National Influenza Sentinel Surveillance,47,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/7/28
+2026,30,Lassa Fever,227,17,6,19,48,6967,1000,237,23.7,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Cerebrospinal Meningitis,5,0,0,4,4,1624,0,104,6.4,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Yellow Fever,61,0,0,17,33,1109,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Cholera,324,275,1,6,12,2764,1943,55,2.0,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Measles,81,0,0,19,43,7428,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Mpox,14,0,0,4,9,476,42,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Acute Flaccid Paralysis,87,0,0,22,73,3984,0,1,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Coronavirus Disease,31,0,0,1,14,1428,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,Diphtheria,237,132,25,9,35,12683,10320,368,2.9,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,30,National Influenza Sentinel Surveillance,36,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/7/30
+2026,31,Lassa Fever,167,17,2,13,38,7135,1017,239,23.5,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Cerebrospinal Meningitis,4,0,0,2,2,1628,0,104,6.4,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Yellow Fever,34,0,0,16,25,1143,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Cholera,170,133,0,2,9,2934,2076,55,1.9,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Measles,83,0,0,19,46,7511,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Mpox,10,0,0,7,10,486,42,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Acute Flaccid Paralysis,71,0,0,23,59,4055,0,1,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Coronavirus Disease,42,0,0,2,21,1470,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,Diphtheria,163,82,27,7,31,12846,10402,395,3.1,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,31,National Influenza Sentinel Surveillance,41,2,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/8/31
+2026,32,Lassa Fever,140,4,1,11,36,7274,1021,240,23.5,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Cerebrospinal Meningitis,5,0,0,3,4,1633,0,104,6.4,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Yellow Fever,27,0,0,10,19,1170,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Cholera,199,130,0,6,12,3133,2206,55,1.8,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Measles,107,0,0,18,49,7618,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Mpox,12,0,0,5,9,498,42,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Acute Flaccid Paralysis,59,0,0,20,53,4114,0,1,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Coronavirus Disease,28,0,0,2,18,1498,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,Diphtheria,131,74,11,6,18,12977,10476,406,3.1,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,32,National Influenza Sentinel Surveillance,28,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/8/32
+2026,33,Lassa Fever,159,14,2,12,36,7434,1035,252,24.3,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Cerebrospinal Meningitis,1,0,0,1,1,1634,0,104,6.4,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Yellow Fever,29,0,0,9,15,1249,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Cholera,180,150,0,4,8,3522,2403,55,1.6,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Measles,98,0,0,16,34,7854,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Mpox,13,0,0,6,8,515,42,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Acute Flaccid Paralysis,81,0,0,23,63,4467,0,1,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Coronavirus Disease,27,0,0,3,13,1526,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,Diphtheria,519,327,64,10,76,17695,13867,673,3.8,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,33,National Influenza Sentinel Surveillance,27,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/8/33
+2026,34,Lassa Fever,146,21,1,14,37,7580,1056,253,24.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Cerebrospinal Meningitis,0,0,0,0,0,1634,0,104,6.4,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Yellow Fever,21,0,0,8,11,1270,8,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Cholera,154,125,3,3,10,3676,2528,58,1.6,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Measles,52,0,0,13,26,7906,0,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Mpox,11,0,0,4,8,526,42,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Acute Flaccid Paralysis,76,0,0,24,59,4543,0,1,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Coronavirus Disease,5,0,0,1,2,1531,14,0,0.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,Diphtheria,639,415,58,11,80,18334,14282,731,4.0,https://ncdc.gov.ng/reports/weekly/2026/8/34
+2026,34,National Influenza Sentinel Surveillance,5,0,,,,,,,,https://ncdc.gov.ng/reports/weekly/2026/8/34
