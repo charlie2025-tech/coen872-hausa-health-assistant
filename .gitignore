@@ -1,0 +1,7 @@
+interaction_log.jsonl
+voice_*
+*.wav
+*.mp3
+*.pdf
+cloudflared
+__pycache__/

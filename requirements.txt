@@ -1,0 +1,16 @@
+accelerate==1.15.0
+beautifulsoup4==4.13.5
+bitsandbytes==0.50.2
+f5-tts==1.1.22
+huggingface_hub==1.33.0
+jiwer==4.0.0
+num2words==0.5.14
+numpy==2.4.6
+pdfplumber==0.11.11
+requests==2.32.4
+scipy==1.16.3
+sentence-transformers==5.7.0
+sentencepiece==0.2.2
+streamlit==1.67.0
+streamlit_mic_recorder==0.0.8
+transformers==5.22.1
